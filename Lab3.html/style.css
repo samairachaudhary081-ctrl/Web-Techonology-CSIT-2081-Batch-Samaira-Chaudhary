@@ -1,0 +1,102 @@
+/* 1. Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Element Selector */
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* 3. Element Selector */
+h1 {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* 4. Group Selector */
+h2, h3 {
+    color: darkblue;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* 5. Class Selector */
+.profile {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    transform: rotate(-90deg);
+    display: block;
+    margin: 10px auto;
+}
+
+/* 6. ID Selector */
+#about {
+    background-color: lightblue;
+    padding: 15px;
+    border: 2px solid blue;
+}
+
+/* 7. Descendant Selector */
+div p {
+    background-color: lightcoral;
+    padding: 10px;
+}
+
+/* 8. Child Selector */
+div > h2 {
+    color: green;
+}
+
+/* 9. Adjacent Sibling Selector */
+h1 + h2 {
+    color: red;
+}
+
+/* 10. General Sibling Selector */
+h2 ~ p {
+    font-size: 16px;
+}
+
+/* 11. Class Selector with Element */
+p.double {
+    border-style: double;
+    border-width: 4px;
+    padding: 10px;
+}
+
+/* 12. Attribute Selector */
+a[href] {
+    color: darkblue;
+    text-decoration: none;
+}
+
+/* 13. Pseudo-class Selector */
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* 14. List Styling */
+ul {
+    margin-left: 30px;
+    line-height: 1.8;
+}
+
+/* 15. Footer Styling */
+footer {
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
