@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Information System</h1>
+        <p>Student Details and Registration Portal</p>
+    </header>
+
+    <nav>
+        <a href="#students">Student Information</a> |
+        <a href="#registration">Registration Form</a>
+    </nav>
+
+    <main>
+
+        <!-- Student Information Table -->
+        <section id="students">
+
+            <h2>Student Information Table</h2>
+
+            <table border="1">
+
+                <caption>Registered Student Records</caption>
+
+                <thead>
+                    <tr>
+                        <th rowspan="2">S.N.</th>
+                        <th rowspan="2">Full Name</th>
+                        <th rowspan="2">Email</th>
+                        <th colspan="2">Academic Details</th>
+                    </tr>
+
+                    <tr>
+                        <th>Program</th>
+                        <th>Semester</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Samaira Chaudhary</td>
+                        <td>samaira@gmail.com</td>
+                        <td>BSC.CSIT</td>
+                        <td>5th</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Riya Pathak</td>
+                        <td>riya@gmail.com</td>
+                        <td>BCA</td>
+                        <td>2nd</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Aradhana Karn</td>
+                        <td>aradhana@gmail.com</td>
+                        <td>BBM</td>
+                        <td>3rd</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Ram Yadav</td>
+                        <td>ram@gmail.com</td>
+                        <td>BIT</td>
+                        <td>1st</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>Ramesh Yadav</td>
+                        <td>ramesh@gmail.com</td>
+                        <td>BBA</td>
+                        <td>5th</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- Student Registration Form -->
+        <section id="registration">
+
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <!-- Full Name -->
+                <label for="fullname">Full Name:</label>
+                <input type="text"
+                       id="fullname"
+                       name="fullname"
+                       placeholder="Enter your full name"
+                       minlength="3"
+                       maxlength="50"
+                       required>
+
+                <br><br>
+
+                <!-- Email -->
+                <label for="email">Email Address:</label>
+                <input type="email"
+                       id="email"   
+                       name="email"
+                       placeholder="example@gmail.com"
+                       required>
+
+                <br><br>
+
+                <!-- Phone Number -->
+                <label for="phone">Phone Number:</label>
+                <input type="tel"
+                       id="phone"
+                       name="phone"
+                       placeholder="Enter 10 digit phone number"
+                       pattern="[0-9]{10}"
+                       minlength="10"
+                       maxlength="10"
+                       required>
+
+                <br><br>
+
+                <!-- Date of Birth -->
+                <label for="dob">Date of Birth:</label>
+                <input type="date"
+                       id="dob"
+                       name="dob"
+                       required>
+
+                <br><br>
+
+                <!-- Gender -->
+                <label>Gender:</label>
+
+                <input type="radio"
+                       id="male"
+                       name="gender"
+                       value="Male"
+                       required>
+                <label for="male">Male</label>
+
+                <input type="radio"
+                       id="female"
+                       name="gender"
+                       value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio"
+                       id="other"
+                       name="gender"
+                       value="Other">
+                <label for="other">Other</label>
+
+                <br><br>
+
+                <!-- Program -->
+                <label for="program">Select Program:</label>
+
+                <select id="program" name="program" required>
+
+                    <option value="">-- Select Program --</option>
+                    <option value="BCSIT">BCS.CSIT</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BIT">BIT</option>
+                    <option value="BBA">BBA</option>
+                    <option value="BBM">BBM</option>
+
+                </select>
+
+                <br><br>
+
+                <!-- Interests -->
+                <label>Interests:</label>
+
+                <input type="checkbox"
+                       id="reading"
+                       name="interests"
+                       value="reading">
+                <label for="reading">Reading</label>
+
+                <input type="checkbox"
+                       id="designing"
+                       name="interests"
+                       value="Designing">
+                <label for="designing">Designing</label>
+
+                <input type="checkbox"
+                       id="gaming"
+                       name="interests"
+                       value="Gaming">
+                <label for="gaming">Gaming</label>
+
+                <input type="checkbox"
+                       id="cooking"
+                       name="interests"
+                       value="Cooking">
+                <label for="Cooking">Cooking</label>
+
+                <br><br>
+
+                <!-- Address -->
+                <label for="address">Address:</label>
+                <br>
+
+                <textarea id="address"
+                          name="address"
+                          rows="4"
+                          cols="40"
+                          minlength="5"
+                          placeholder="Enter your address"
+                          required></textarea>
+
+                <br><br>
+
+                <!-- Submit and Reset Buttons -->
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Information System. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
